@@ -1,0 +1,6 @@
+{
+  "name": "For My Zuha",
+  "description": "An interactive, adorable romantic storytelling apology and love application for Zuha with cute transitions, custom assets, and a dodging forgiveness button.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
